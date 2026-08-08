@@ -1,0 +1,8 @@
+.env
+*.json
+app.py
+main_2.py
+model_check.py
+.venv/
+__pycache__/
+PDF/
